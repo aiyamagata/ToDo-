@@ -1,0 +1,52 @@
+# 機密情報・認証情報
+credentials.json
+token.json
+token.pickle
+.env
+.env.local
+*.key
+*.pem
+
+# 設定ファイル（実際の値が入ったもの）
+config_local.py
+config_production.py
+*.secret
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 一時ファイル
+*.log
+*.tmp
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# テスト用データ
+test_data/
+sample_data_local.csv
+
+# 未使用のディレクトリ
+config/
+core/
+scripts/
+tests/
+utils/
+
